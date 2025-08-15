@@ -1,0 +1,3 @@
+/Users/wangyijin/CLionProjects/winter/cmake-build-debug/CMakeFiles/winter.dir
+/Users/wangyijin/CLionProjects/winter/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/wangyijin/CLionProjects/winter/cmake-build-debug/CMakeFiles/rebuild_cache.dir

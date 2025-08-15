@@ -1,0 +1,17 @@
+# ninja log v5
+19	6906	1755293620598995642	CMakeFiles/winter.dir/floatBuffer.cpp.o	f2dc90f06afc9481
+17	7077	1755293620780254807	CMakeFiles/winter.dir/vertex.cpp.o	e22113a8c70c2270
+18	7208	1755293620915039629	CMakeFiles/winter.dir/mesh.cpp.o	590e9827f1f94969
+5809	7619	1755293621327401118	CMakeFiles/winter.dir/window.cpp.o	792e4abc085a4e92
+17	5807	1755293619525077188	CMakeFiles/winter.dir/renderUtil.cpp.o	8bb33260fc3fb36b
+8362	9571	1755293623287856511	CMakeFiles/winter.dir/quaternion.cpp.o	878983c29939c946
+20	7284	1755293620991262158	CMakeFiles/winter.dir/mainComponent.cpp.o	c46933d8d4d73fad
+7620	9865	1755293623580476227	CMakeFiles/winter.dir/matrix4f.cpp.o	d461cb0b03aceb03
+7208	8801	1755293622509133524	CMakeFiles/winter.dir/vector2f.cpp.o	9bb3a8edda075c8c
+7078	8786	1755293622496565329	CMakeFiles/winter.dir/game.cpp.o	7d7c588a26daf9a8
+7285	8859	1755293622566147800	CMakeFiles/winter.dir/vector3f.cpp.o	6b5c52031ee3f050
+18	7100	1755293620801762007	CMakeFiles/winter.dir/util.cpp.o	2d0d7cb345d8faba
+6913	8361	1755293622069744302	CMakeFiles/winter.dir/time.cpp.o	deaf6bd79e57a913
+7100	8811	1755293622518501408	CMakeFiles/winter.dir/input.cpp.o	bd16323ba47d4380
+12	290	1702698277863933872	build.ninja	5796e74342a95b53
+9866	11751	1755293625462585669	winter	f1a9dcda1b729b1b
